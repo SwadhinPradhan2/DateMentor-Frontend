@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Sparkles, ArrowLeft, Eye, EyeOff } from "lucide-react";
 
+
 export default function SignIn({ onSignInSuccess, onBackToHome }) {
   const [isLogin, setIsLogin] = useState(true);
   const [isLoading, setIsLoading] = useState(false);
@@ -14,7 +15,7 @@ export default function SignIn({ onSignInSuccess, onBackToHome }) {
     password: "",
   });
 
-  const API_URL = "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL;
 
   // Check if user is already logged in
   useEffect(() => {

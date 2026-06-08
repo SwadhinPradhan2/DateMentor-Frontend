@@ -9,6 +9,8 @@ export default function ChatPage({ onLogout, onBackToHome }) {
     }
   ]);
   
+
+  const API_URL = import.meta.env.VITE_API_URL;
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [conversationId, setConversationId] = useState(null);
@@ -18,7 +20,6 @@ export default function ChatPage({ onLogout, onBackToHome }) {
   const [user, setUser] = useState(null);
   const messagesEndRef = useRef(null);
 
-  const API_URL = "http://127.0.0.1:8000";
 
   // Suggestion categories with icons and prompts
   const suggestions = [
